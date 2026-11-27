@@ -1,0 +1,4 @@
+﻿song_id,song_name,brand,artist,source_title,version,song_type,release_date,enabled,notes
+sample-001,HELLO!!,876,日高愛・水谷絵理・秋月涼,,,,,TRUE,入力例
+sample-002,READY!!,765AS,765PRO ALLSTARS,,,,,TRUE,入力例
+sample-003,ALIVE,876,日高愛,,,,,TRUE,入力例

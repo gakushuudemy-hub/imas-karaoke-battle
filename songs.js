@@ -1,0 +1,5 @@
+// 試作用。歌手未登録の曲も含む。
+const BRANDS=['765AS','シンデレラガールズ','ミリオンライブ！','SideM','シャイニーカラーズ','学園アイドルマスター','ヴイアライヴ','876プロダクション','その他・合同楽曲'];
+const SONGS=[
+['READY!!',0],['CHANGE!!!!',0],['GO MY WAY!!',0],['自分REST@RT',0],['THE IDOLM@STER',0],['約束',0],['お願い！シンデレラ',1],['Star!!',1],['M@GIC☆',1],['GOIN’!!!',1],['EVERMORE',1],['Thank You!',2],['Welcome!!',2],['Brand New Theater!',2],['Rat A Tat!!!',2],['UNION!!',2],['DRIVE A LIVE',3],['Beyond The Dream',3],['Reason!!',3],['Growing Smiles！',3],['Spread the Wings!!',4],['Ambitious Eve',4],['シャイノグラフィ',4],['Dye the sky.',4],['初',5],['Campus mode!!',5],['仮のヴイアラ楽曲（テスト）',6],['HELLO!!',7],['ALIVE',7],['Dazzling World',7],['プリコグ',7],['なんどでも笑おう',8],['M@STERPIECE（合同枠テスト）',8]
+].map(([name,brand],i)=>({id:'demo-'+(i+1),name,brand,artist:({'READY!!':'765PRO ALLSTARS','CHANGE!!!!':'765PRO ALLSTARS','お願い！シンデレラ':'THE IDOLM@STER CINDERELLA GIRLS','Thank You!':'765 MILLIONSTARS','DRIVE A LIVE':'315 ALLSTARS','Spread the Wings!!':'シャイニーカラーズ','HELLO!!':'日高愛・水谷絵理・秋月涼','ALIVE':'日高愛','Dazzling World':'秋月涼','プリコグ':'水谷絵理'})[name]||'',demo:true}));
